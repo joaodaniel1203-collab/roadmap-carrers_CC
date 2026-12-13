@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "Compilar e depurar mini-shell",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/projeto/mini-shell_arena/msh",
+            "cwd": "${workspaceFolder}/projeto/mini-shell_arena",
+            "preLaunchTask": "compilar mini-shell",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "stopAtEntry": false
+        }
+    ]
+}

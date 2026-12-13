@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -std=c11 -Wall -Wextra -Werror -g -Iinclude -fsanitize=address,undefined
+CFLAGS = -std=c11 -Wall -Wextra -Werror -g -Iinclude
 SRCS = src/main.c src/shell.c src/arena.c
 TARGET = msh
 
